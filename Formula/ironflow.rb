@@ -5,21 +5,21 @@
 class Ironflow < Formula
   desc "Event-driven backend platform with durable workflows"
   homepage "https://ironflow.run"
-  version "0.61.0"
+  version "1.0.0"
   license "LicenseRef-Ironflow-EULA"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/sahina/ironflow-releases/releases/download/v0.61.0/ironflow_0.61.0_darwin_amd64.tar.gz"
-      sha256 "25ac53910c82db65e11ec2f07f3921400f0e609997e884e17e7f0d7423f283f0"
+      url "https://github.com/sahina/ironflow-releases/releases/download/v1.0.0/ironflow_1.0.0_darwin_amd64.tar.gz"
+      sha256 "332eebca56367cf45541864f6ad6886da463965638e44d42bdf59ec5b6cb78b0"
 
       define_method(:install) do
         bin.install "ironflow"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/sahina/ironflow-releases/releases/download/v0.61.0/ironflow_0.61.0_darwin_arm64.tar.gz"
-      sha256 "99834451c5cf07457da98b2b7e08739d101a4180e89ab4cc316a0441966c194b"
+      url "https://github.com/sahina/ironflow-releases/releases/download/v1.0.0/ironflow_1.0.0_darwin_arm64.tar.gz"
+      sha256 "ca13d87e5cff6a3ea5338c25ac0a55f81f45934e7d26dbdfb2af1cd67199fc5a"
 
       define_method(:install) do
         bin.install "ironflow"
@@ -29,15 +29,15 @@ class Ironflow < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sahina/ironflow-releases/releases/download/v0.61.0/ironflow_0.61.0_linux_amd64.tar.gz"
-      sha256 "c5d8fce7c9dd8efed6dc674b5a2c3054308a67d6cb787da36814b208e7c1d7cc"
+      url "https://github.com/sahina/ironflow-releases/releases/download/v1.0.0/ironflow_1.0.0_linux_amd64.tar.gz"
+      sha256 "841e45b9ad05ec66d448dcdf56d7b08f5f8591ba3bf36bd60d5384fd51a61cd7"
       define_method(:install) do
         bin.install "ironflow"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sahina/ironflow-releases/releases/download/v0.61.0/ironflow_0.61.0_linux_arm64.tar.gz"
-      sha256 "4d7053b4d5a62d006f2c8db9dbbdfae6e6c3cc9c9e31dca782f57e0dfa0bbd5e"
+      url "https://github.com/sahina/ironflow-releases/releases/download/v1.0.0/ironflow_1.0.0_linux_arm64.tar.gz"
+      sha256 "f79fe060e923fea0ae5defade517bfa11d8974eafcede037b91dc9dbcfee9692"
       define_method(:install) do
         bin.install "ironflow"
       end
